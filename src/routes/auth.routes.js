@@ -1,8 +1,8 @@
 const { Router } = require('express');
 const authController = require('../controllers/auth.controller')
 const authRoutes = Router();
+// const authMiddleware = require('../middlewares/auth.middleware')
 const authMiddleware = require('../middlewares/auth.middleware')
-
 
 // register api
 authRoutes.post('/register',authController.registerUserController)
